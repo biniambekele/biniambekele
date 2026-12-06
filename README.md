@@ -6,3 +6,7 @@
 * [Personal Website](https://biniambekele.com)
 
 **Most of my GitHub activity occurs under my other account [@andornaut](https://github.com/andornaut).**
+
+## Verification
+
+Run `make check` with Docker available to lint this README and the container scripts.

@@ -11,4 +11,4 @@
 
 ## Verification
 
-Run `make check` with Docker available to lint this README and the container scripts.
+Run `make check` with Docker available to lint this README and the container scripts and check formatting with Prettier.
